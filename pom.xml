@@ -25,6 +25,7 @@
         <module>utils-support-resource-vnc</module>
         <module>utils-support-resource-tshark</module>
         <module>utils-support-resource-rdp</module>
+        <module>utils-support-resource-openembed</module>
     </modules>
 
     <repositories>
